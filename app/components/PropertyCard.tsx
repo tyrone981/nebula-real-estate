@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { useState, useMemo, useEffect } from "react";
-import { useRouter } from "next/navigation";
 import { AiOutlineHeart, AiFillHeart } from "react-icons/ai";
 import { FaBed, FaBath, FaCar, FaRulerCombined, FaMapMarker, FaCalendar } from "react-icons/fa";
 
@@ -18,18 +17,13 @@ interface Property {
 const PropertyCard = ({ property }: { property: Property }) => {
   const [liked, setLiked] = useState(false);
   const [daysSinceListed, setDaysSinceListed] = useState(0);
-  const router = useRouter();
 
   useEffect(() => {
     setDaysSinceListed(Math.floor((new Date().getTime() - new Date(property.createdAt).getTime()) / (1000 * 60 * 60 * 24)));
   }, [property.createdAt]);
 
-  const handleCardClick = () => {
-    router.push(`/properties/${property.id}`);
-  };
-
   const handleHeartClick = (e: React.MouseEvent) => {
-    e.stopPropagation(); // Prevent card click when heart is clicked
+    e.stopPropagation();
     setLiked(!liked);
   };
 
@@ -51,8 +45,7 @@ const PropertyCard = ({ property }: { property: Property }) => {
 
   return (
     <div
-      className="bg-white border border-sky-200 rounded-2xl shadow-lg p-2 hover:shadow-[0_0_20px_rgba(135,206,235,0.4)] transition-all duration-300 relative overflow-hidden cursor-pointer"
-      onClick={handleCardClick}
+      className="bg-white border border-sky-200 rounded-2xl shadow-lg p-2 hover:shadow-[0_0_20px_rgba(135,206,235,0.4)] transition-all duration-300 relative overflow-hidden"
     >
       {/* Status Badge */}
       <div className="absolute top-2 left-2 z-10">
