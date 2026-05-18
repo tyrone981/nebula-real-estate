@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "title": "Modern Apartment",
+    "location": "Douala",
+    "price": 50000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "image": "https://q-xx.bstatic.com/xdata/images/hotel/max600/606262904.jpg?k=fac2a371f244b687473bf8231c58d4271d9990a9b3cffedb1dd562f9068be51b&o=&a=1311119",
+    "createdAt": "2024-01-01"
+  },
+  {
+    "id": 2,
+    "title": "Luxury Villa",
+    "location": "Yaounde",
+    "price": 150000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1528608920790050112/original/c7f56591-8abb-443c-b041-3d4cc2a221ad.png?im_w=1440",
+    "createdAt": "2024-02-01"
+  },
+  {
+    "id": 3,
+    "title": "Cozy Studio",
+    "location": "Buea",
+    "price": 30000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1622537234858828910/original/80e912ef-cf64-4b14-b542-742814b6f42e.jpeg?im_w=1440",
+    "createdAt": "2024-03-01"
+  },
+  {
+    "id": 4,
+    "title": "Family House",
+    "location": "Douala",
+    "price": 80000,
+    "type": "House",
+    "bedrooms": 3,
+    "image": "https://a0.muscache.com/im/pictures/miso/Hosting-842828331226662509/original/64afa4e2-4ddf-4f2f-9eda-6fdc242a2b2f.jpeg?im_w=1440",
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": 5,
+    "title": "Beachfront Villa",
+    "location": "Limbe",
+    "price": 200000,
+    "type": "Villa",
+    "bedrooms": 5,
+    "image": "https://q-xx.bstatic.com/xdata/images/hotel/max1440/481738335.jpg?k=c2d8249402b889ea59f050204c9b652234a3862165bf99dc1b54c32d89240e09&o=&a=1311119",
+    "createdAt": "2024-02-10"
+  },
+  {
+    "id": 6,
+    "title": "Budget Apartment",
+    "location": "Bamenda",
+    "price": 25000,
+    "type": "Apartment",
+    "bedrooms": 1,
+    "image": "https://q-xx.bstatic.com/xdata/images/hotel/max1440/202855979.jpg?k=c9eeed6bde5093358bdcc576cfd0f0e3c700c2184d5fe2ed7d393fa45f56f682&o=&a=1311119",
+    "createdAt": "2024-03-10"
+  },
+  {
+    "id": 7,
+    "title": "Executive Duplex",
+    "location": "Yaounde",
+    "price": 120000,
+    "type": "House",
+    "bedrooms": 4,
+    "image": "https://q-xx.bstatic.com/xdata/images/hotel/max1440/480925226.jpg?k=3a94b43881264a027a68977d7710f55bcca2e54f4dbd2e5c2ce6ef8b077d84ef&o=&a=1311119",
+    "createdAt": "2024-01-20"
+  },
+  {
+    "id": 8,
+    "title": "Mini Flat",
+    "location": "Douala",
+    "price": 40000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "image":"https://q-xx.bstatic.com/xdata/images/hotel/max1440/699756960.jpg?k=67ef51d614ff992ead3fcdb62f4b2a97bb6009be7ccf31abcc4ecdeaa95f2010&o=&a=1311119",
+    "createdAt": "2024-02-18"
+  },
+  {
+    "id": 9,
+    "title": "Student Room",
+    "location": "Buea",
+    "price": 15000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "image": "https://media.vrbo.com/lodging/120000000/119330000/119324400/119324341/e35fb91a.jpg?impolicy=ccrop&w=1000&h=666&q=medium",
+    "createdAt": "2024-03-15"
+  },
+  {
+    "id": 10,
+    "title": "Luxury Penthouse",
+    "location": "Douala",
+    "price": 250000,
+    "type": "Apartment",
+    "bedrooms": 5,
+    "image": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-02-25"
+  },
+  {
+    "id": 11,
+    "title": "Garden Bungalow",
+    "location": "Kribi",
+    "price": 75000,
+    "type": "House",
+    "bedrooms": 3,
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-03-20"
+  },
+  {
+    "id": 12,
+    "title": "Downtown Loft",
+    "location": "Yaounde",
+    "price": 90000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-01-28"
+  },
+  {
+    "id": 13,
+    "title": "Mountain View Cabin",
+    "location": "Bamenda",
+    "price": 55000,
+    "type": "House",
+    "bedrooms": 2,
+    "image": "https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-02-05"
+  },
+  {
+    "id": 14,
+    "title": "Seaside Cottage",
+    "location": "Limbe",
+    "price": 65000,
+    "type": "House",
+    "bedrooms": 3,
+    "image": "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-03-05"
+  },
+  {
+    "id": 15,
+    "title": "Compact Studio",
+    "location": "Douala",
+    "price": 35000,
+    "type": "Studio",
+    "bedrooms": 1,
+    "image": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-02-12"
+  },
+  {
+    "id": 16,
+    "title": "Executive Mansion",
+    "location": "Yaounde",
+    "price": 350000,
+    "type": "Villa",
+    "bedrooms": 6,
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-01-10"
+  },
+  {
+    "id": 17,
+    "title": "Urban Apartment",
+    "location": "Buea",
+    "price": 45000,
+    "type": "Apartment",
+    "bedrooms": 2,
+    "image": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-03-08"
+  },
+  {
+    "id": 18,
+    "title": "Traditional Compound",
+    "location": "Bamenda",
+    "price": 95000,
+    "type": "House",
+    "bedrooms": 4,
+    "image": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-02-20"
+  },
+  {
+    "id": 19,
+    "title": "Riverside Villa",
+    "location": "Kribi",
+    "price": 180000,
+    "type": "Villa",
+    "bedrooms": 4,
+    "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-01-25"
+  },
+  {
+    "id": 20,
+    "title": "Modern Townhouse",
+    "location": "Douala",
+    "price": 110000,
+    "type": "House",
+    "bedrooms": 3,
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "createdAt": "2024-03-12"
+  }
+]
+
